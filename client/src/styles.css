@@ -75,7 +75,7 @@ a {
 }
 
 .logo:before {
-  content: 'L';
+  content: 'A';
   background: var(--primary);
   color: #ffffff;
   width: 38px;
