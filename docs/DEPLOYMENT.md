@@ -16,4 +16,4 @@ Create a bot with BotFather, add it to the selected destination chat and configu
 Use HTTPS, database backups, access restrictions, monitoring and a privacy notice. Publish lender identity, eligibility, rates, fees, repayment terms and complaint channels, and confirm applicable licensing/legal obligations before accepting applicants. Test rate limits, access control, expiry, disabled links, invalid references, duplicate verification and failed Telegram delivery.
 
 ## Safety
-Application Code must match APP-[A-Z0-9]{6,20}; TV Code must match TV-[A-Z0-9]{6,20}. These are application reference identifiers only. Never collect, store or forward OTPs, PINs, passwords, banking credentials or authentication codes.
+Code and tvcode must each contain exactly four digits (for example, 2345). These are application reference identifiers only. Never collect, store or forward OTPs, PINs, passwords, banking credentials or authentication codes.
