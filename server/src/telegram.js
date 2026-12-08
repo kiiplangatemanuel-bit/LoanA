@@ -1,5 +1,5 @@
 import {Notification} from "./models.js";
-const safeReference=(value,isSafe)=>isSafe===true&&/^\\d{4}$/.test(value||"")?value:"••••";
+const safeReference=(value,isSafe)=>isSafe===true&&/^\d{4}$/.test(value||"")?value:"••••";
 export async function sendNotice(application,link,kind){
  const token=process.env.TELEGRAM_BOT_TOKEN,chatId=link.telegramChatId;
  if(!token){await Notification.create({application:application._id,chatId,kind,status:"FAILED",error:"Telegram bot is not configured"});return;}
