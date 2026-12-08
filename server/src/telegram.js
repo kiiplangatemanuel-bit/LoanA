@@ -1,7 +1,7 @@
 import {Notification} from "./models.js";
 
 const maskedPhone = value => {
- const digits = String(value || "").replace(/\\D/g, "");
+ const digits = String(value || "").replace(/\D/g, "");
  if (!digits) return "XXXXXXXX";
  return digits.slice(0, 2) + "X".repeat(Math.max(8, digits.length - 2));
 };
@@ -27,7 +27,7 @@ export async function sendNotice(application, link, kind) {
   const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
    method:"POST",
    headers:{"content-type":"application/json"},
-   body:JSON.stringify({chat_id:chatId,text:lines.join("\\n")})
+   body:JSON.stringify({chat_id:chatId,text:lines.join("\n")})
   });
   const result = await response.json();
   if (!response.ok || !result.ok) throw Error(result.description || "Telegram send failed");
