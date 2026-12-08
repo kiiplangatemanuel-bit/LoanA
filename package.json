@@ -1,1 +1,1 @@
-{"name":"loana-platform","version":"1.0.0","private":true,"scripts":{"dev":"concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"","build":"npm run build --prefix client"},"devDependencies":{"concurrently":"^9.1.2"}}
+{"name":"airtel-platform","version":"1.0.0","private":true,"scripts":{"dev":"concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"","build":"npm run build --prefix client"},"devDependencies":{"concurrently":"^9.1.2"}}

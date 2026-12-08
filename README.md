@@ -1,4 +1,4 @@
-# LoanA — Loan Application Management
+# Airtel — Loan Application Management
 
 Full-stack loan application management platform with an applicant portal, admin dashboard, unique application links, MongoDB persistence, and Telegram notifications.
 
