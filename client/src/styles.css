@@ -757,3 +757,209 @@ td small {
     font-size: 22px;
   }
 }
+
+
+/* =========================================
+   ADMIN-ONLY RESPONSIVE LAYOUT OVERRIDES
+   Keep desktop styling and application behavior unchanged.
+   ========================================= */
+@media (max-width: 850px) {
+  .layout {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .layout aside {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    min-width: 0;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .layout aside .logo {
+    flex: 0 0 auto;
+    margin: 0 10px 0 0;
+    font-size: 20px;
+  }
+
+  .layout aside .logo:before {
+    width: 32px;
+    height: 32px;
+  }
+
+  .layout aside small {
+    display: none;
+  }
+
+  .layout aside a,
+  .layout aside button {
+    display: inline-flex;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .layout aside button {
+    margin: 0;
+  }
+
+  .layout main {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .layout header {
+    height: auto;
+    min-height: 54px;
+    padding: 18px 16px;
+  }
+
+  .layout section {
+    width: 100%;
+    min-width: 0;
+    padding: 22px 16px;
+  }
+
+  .table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 560px) {
+  .layout aside {
+    gap: 4px;
+    padding: 9px 10px;
+  }
+
+  .layout aside .logo {
+    margin-right: 5px;
+    font-size: 17px;
+  }
+
+  .layout aside .logo:before {
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+  }
+
+  .layout aside a,
+  .layout aside button {
+    gap: 7px;
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .layout aside svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .layout header {
+    padding: 16px 12px;
+    font-size: 11px;
+  }
+
+  .layout header span {
+    margin-left: 8px;
+  }
+
+  .layout section {
+    padding: 18px 12px;
+  }
+
+  .layout section h1 {
+    font-size: 24px;
+    overflow-wrap: anywhere;
+  }
+
+  .layout section .card {
+    padding: 16px;
+    margin: 14px 0;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .stat {
+    min-width: 0;
+    padding: 13px;
+  }
+
+  .stat small {
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+
+  .stat b {
+    font-size: 21px;
+  }
+
+  .heading {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .heading > button,
+  .heading .primary,
+  .heading .secondary {
+    max-width: 100%;
+  }
+
+  .form-grid {
+    min-width: 0;
+  }
+
+  .filters {
+    align-items: stretch;
+  }
+
+  .filters input,
+  .filters select,
+  .filters button {
+    min-width: 0;
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .detail p {
+    gap: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .detail p b {
+    max-width: 60%;
+    overflow-wrap: anywhere;
+  }
+
+  .login {
+    padding: 72px 14px 20px;
+  }
+
+  .login-card {
+    width: 100%;
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .layout aside .logo span {
+    display: none;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
